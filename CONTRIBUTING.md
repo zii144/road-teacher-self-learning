@@ -48,7 +48,7 @@ const SECTION_TITLES = { A: '…', /* B–J */ };
 ```
 
 - `type` 對應畫面標籤：觀→觀念題、操→操作題、情→情境題、陷→常見錯誤題
-- `index.html` 首頁指標（76 題、10 章）與 `e2e/quiz.spec.js` 的「已完成 n / 76」會隨題數變動，請同步
+- `index.html` 首頁指標（79 題、10 章）與 `e2e/quiz.spec.js` 的「已完成 n / 79」會隨題數變動，請同步
 - 題庫為內部教材，請勿把真實個資、未公開帳號或內部網址寫進選項
 
 ## 測試約定
@@ -56,7 +56,7 @@ const SECTION_TITLES = { A: '…', /* B–J */ };
 - 四個 Playwright 專案：`mobile`（390×844）、`tablet`（768×1024）、`tablet-landscape`（1024×768）、`desktop`（1280×800）
 - 寬度 `< 1100` 視為緊湊殼（底部分頁）；`≥ 1100` 為桌面側欄
 - 測試以 `/?e2e=1` 進入，略過手機提示 modal
-- 每則測試會清掉 `org-training-quiz-v1`
+- 每則測試會清掉 `org-training-quiz-v2`
 - `workers: 1`、`fullyParallel: false`，避免共用靜態伺服器與 localStorage 互相干擾
 
 錄示範影片：
