@@ -7,7 +7,7 @@ function isCompact(page) {
 
 async function openFresh(page) {
   await page.goto('/?e2e=1');
-  await page.evaluate(() => localStorage.removeItem('org-training-quiz-v1'));
+  await page.evaluate(() => localStorage.removeItem('org-training-quiz-v2'));
   await page.goto('/?e2e=1');
   await expect(page.locator('#mobileTipModal')).not.toHaveClass(/show/);
 }
@@ -130,7 +130,7 @@ test.describe('ORG self-learning quiz', () => {
     await page.locator('#submitBtn').click();
     await expect(page.locator('#feedback')).toHaveClass(/show/);
     await expect(page.locator('#feedback')).toContainText('答錯了');
-    await expect(page.locator('#progressText')).toContainText('已完成 1 / 76');
+    await expect(page.locator('#progressText')).toContainText('已完成 1 / 79');
 
     await page.locator('#nextBtn').click();
     await expect(page.locator('#qid')).toHaveText('A2');
@@ -162,7 +162,7 @@ test.describe('ORG self-learning quiz', () => {
     await page.goto('/?e2e=1');
     await goQuizTab(page);
 
-    await expect(page.locator('#progressText')).toContainText('已完成 1 / 76');
+    await expect(page.locator('#progressText')).toContainText('已完成 1 / 79');
     await expect(page.locator('#qid')).toHaveText('A1');
     await expect(page.locator('#feedback')).toHaveClass(/show/);
     await expect(page.locator('#feedback')).toHaveClass(/good/);
@@ -183,8 +183,8 @@ test.describe('ORG self-learning quiz', () => {
       await page.locator('#resetBtn').click();
     }
 
-    await expect(page.locator('#progressText')).toContainText('已完成 0 / 76');
-    const stored = await page.evaluate(() => localStorage.getItem('org-training-quiz-v1'));
+    await expect(page.locator('#progressText')).toContainText('已完成 0 / 79');
+    const stored = await page.evaluate(() => localStorage.getItem('org-training-quiz-v2'));
     expect(stored).toBeNull();
   });
 

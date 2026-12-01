@@ -1,5 +1,5 @@
 const LETTERS = ['A', 'B', 'C', 'D'];
-const STORAGE_KEY = 'org-training-quiz-v1';
+const STORAGE_KEY = 'org-training-quiz-v2';
 let state = { current: 0, answers: {}, submitted: {} };
 try {
   const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');

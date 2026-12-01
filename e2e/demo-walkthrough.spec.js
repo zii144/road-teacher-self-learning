@@ -36,7 +36,7 @@ test.describe('platform operation videos', () => {
     test.skip(!fileKey, 'phone / tablet / web projects only');
 
     await page.goto('/');
-    await page.evaluate(() => localStorage.removeItem('org-training-quiz-v1'));
+    await page.evaluate(() => localStorage.removeItem('org-training-quiz-v2'));
     await page.goto('/');
 
     await expect(page.locator('#mobileTipModal')).toHaveClass(/show/);

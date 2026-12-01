@@ -8,7 +8,7 @@
   ├─ questions.js   QUESTIONS[]、SECTION_TITLES
   └─ app.js         狀態、渲染、事件、localStorage
          │
-         └─ localStorage['org-training-quiz-v1']
+         └─ localStorage['org-training-quiz-v2']
               { current, answers, submitted }
 ```
 
@@ -54,7 +54,7 @@ state = {
 
 ## 測試如何對準產品
 
-`playwright.config.mjs` 啟動同一個 Python 靜態伺服器（`127.0.0.1:8765`），以 Chromium 模擬四種 viewport。產品契約（品牌文案、題數 76、分頁切換、localStorage、重設）寫在 `e2e/quiz.spec.js`。示範影片是另一份 spec，預設 skip，僅 `RECORD_VIDEO=1` 時跑 mobile／tablet／desktop 三條。
+`playwright.config.mjs` 啟動同一個 Python 靜態伺服器（`127.0.0.1:8765`），以 Chromium 模擬四種 viewport。產品契約（品牌文案、題數 79、分頁切換、localStorage、重設）寫在 `e2e/quiz.spec.js`。示範影片是另一份 spec，預設 skip，僅 `RECORD_VIDEO=1` 時跑 mobile／tablet／desktop 三條。
 
 ## 明確不做的事
 
